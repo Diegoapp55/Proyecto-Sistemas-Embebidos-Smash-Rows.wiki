@@ -1,6 +1,6 @@
-# Smash Rows
+# **Smash Rows**
 
-- **Problemática**
+## **Problemática**
 
 La agenda de desarrollo sostenible (ODS) de la ONU plantea entre sus objetivos el de la salud y el bienestar, donde se tienen como metas "el acceso a servicios de salud esenciales de calidad y el acceso a medicamentos y vacunas inocuos, eficaces, asequibles y de calidad para todos". (ODS. 2030)
 
@@ -9,10 +9,10 @@ En la actualidad, las entidades encargadas de velar por garantizar al usuario pr
 Esta falta de eficiencia puede deberse a la creciente demanda de medicamentos, el aumento del número de usuarios y la escasez de puntos de distribución y de personal, pero principalmente, se debe a la falta de conocimiento y estudio de la problemática. Al tratarse del sector de la salud, se esperaría que con el pasar de los años, un problema que afecta a tantas personas se fuese solventando, pero lamentablemente, y por experiencia del equipo de trabajo, no ha sido el caso.\\En respuesta a lo anterior, se busca plantear una propuesta tecnológica que permita desde la información conocida y la experiencia en el problema, optimizar el proceso de entrega de medicamentos por las EPS, buscando lograr un servicio eficaz y de calidad para los usuarios.
 
 
-# Objetivos :)
-## Primero
+## Objetivos :)
+### Primero
 ### Segundo
-#### Tercero
+### Tercero
 ---
 - Probando
 - Listas
