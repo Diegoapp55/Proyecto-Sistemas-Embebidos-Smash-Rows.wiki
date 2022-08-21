@@ -18,5 +18,16 @@ La falta de eficiencia observada puede deberse a la creciente demanda de medicam
 [www.wikipedia.com](www.wikipedia.com)
 
 ## Requerimientos
+### Funcionales
+- Identificación del usuario mediante la lectura de documento o digitación del mismo.
+- La base de datos, se encargará de determinar si los usuarios ingresados están registrados, además de revisar si tienen o no asignados medicamentos.
+- Se informará desde el registro, si hay o no la disponibilidad de los medicamentos requeridos por el usuario.
+- El sistema realizará una identificación de los medicamentos requeridos por cada usuario registrado y posteriormente estos se dispensarán automáticamente a caja.
+
+### No Funcionales
+- Si un usuario no está registrado no habrá funcionalidad por parte del dispositivo.
+- Posibilidad de dispensación de medicamentos erróneos. El personal encargado debe realizar una confirmación de la entrega.
+- Se recomienda el uso de personal encargado para la supervisión de la operación del dispositivo,
+
 ---
 - 😎😎😎
