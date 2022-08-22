@@ -33,4 +33,4 @@ La falta de eficiencia observada puede deberse a la creciente demanda de medicam
 - 😎😎😎
 
 ## Diagrama de bloques
-
+![](https://github.com/Diegoapp55/Proyecto-Sistemas-Embebidos/blob/b7f26e0b23a02f1183b896aaab781e9cca165db7/Imagens/Diagrama%20bloques%20P.%20Embebidos%20(1).png)
