@@ -31,3 +31,6 @@ La falta de eficiencia observada puede deberse a la creciente demanda de medicam
 
 ---
 - 😎😎😎
+
+## Diagrama de bloques
+
