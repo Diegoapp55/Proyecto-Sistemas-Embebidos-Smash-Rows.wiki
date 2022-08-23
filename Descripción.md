@@ -33,7 +33,7 @@ La falta de eficiencia observada puede deberse a la creciente demanda de medicam
 - 😎😎😎
 
 ## Diagrama de bloques
-![](/Img/Diagrama-bloques-P.-Embebidos "Diagrama de bloques que modela el sistema embebido")
+![](https://raw.githubusercontent.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/main/Imagenes/Diagrama-bloques-P.-Embebidos.png "Diagrama de bloques que modela el sistema embebido")
 
 ## Diagrama de flujo
-![](/Img/D.-Flujo-Sistemas-Embebidos.png  "Descripción de funcionamiento")
+![](https://raw.githubusercontent.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/main/Imagenes/D.-Flujo-Sistemas-Embebidos.png  "Descripción de funcionamiento")
