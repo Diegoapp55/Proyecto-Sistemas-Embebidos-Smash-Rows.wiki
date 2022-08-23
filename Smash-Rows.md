@@ -1,6 +1,10 @@
-# **Smash Rows**
+## Integrantes
+- Raúl Andrés Guzmán Mayorga
+- Sergio Andrés Guevara Contreras
+- Diego Alejandro Sánchez Mendoza
+- Eduardo Toro Bernal
 
-## **Descripción de la Problemática**
+## Descripción de la Problemática
 
 Entre los objetivos de desarrollo sostenible planteados por las Naciones Unidas (ODS) se encuentra el de la salud y el bienestar, donde se tienen como metas "el acceso a servicios de salud esenciales de calidad y el acceso a medicamentos y vacunas inocuos, eficaces, asequibles y de calidad para todos". (ODS. 2030)
 
@@ -8,14 +12,17 @@ En la actualidad, las entidades encargadas de velar por garantizar al usuario pr
 
 La falta de eficiencia observada puede deberse a la creciente demanda de medicamentos, el aumento en la cantidad de usuarios y la escasez de puntos de distribución y de personal encargado en los mismos, pero principalmente, se debe al desconocimiento y falta de investigación de la problemática. Se esperaría que con el pasar del tiempo, una problemática que afecta significativamente la prestación del servicio de la salud se fuese solucionando, sin embargo, lamentablemente y por experiencia del equipo de trabajo, esto no ha sucedido. Como respuesta a la problemática anterior, se planea realizar una propuesta tecnológica que permita desde el conocimiento de la problemática y las experiencias propias, optimizar el proceso de entrega de medicamentos en las EPS, buscando un mejoramiento en la prestación del servicio, con gran calidad y eficacia.
 
-## Objetivos :)
-### Primero
-### Segundo
-### Tercero
----
-- Probando
-- Listas
-[www.wikipedia.com](www.wikipedia.com)
+## Objetivos
+### General
+Facilitar el registro, procesamiento y entrega de los medicamentos a los pacientes, a través del desarrollo de una interfaz sencilla que comunique al usuario con el sistema embebido con el fin de minimizar los tiempos de espera en las filas que se forman en los centros de distribución de medicamentos.
+
+### Específicos
+1. Agilizar las filas que se crean en las unidades prestadoras de salud.
+2. Optimizar el proceso de registro y entrega de medicamentos.
+3. Evitar tiempos de espera innecesarios debido a la no disponibilidad de los medicamentos a reclamar en ese momento.
+
+## Alcance
+Este proyecto busca atacar una problemática conocida en el sector de la salud pública como lo es la gran cantidad de tiempo gastado en las enormes filas que se forman para reclamar medicamentos a las puertas de los centros de distribución de medicamentos mediante un sistema embebido que hace un primer registro de forma rápida del paciente, reconoce su formula médica e informa sí dicho tipo y cantidad de medicamento se encuentra disponible en el lugar. De ser así, el sistema embebido se encargara de, automáticamente, registrar y efectuar la entrega de medicamentos de bajo riesgo al paciente.
 
 ## Requerimientos
 ### Funcionales
@@ -29,8 +36,10 @@ La falta de eficiencia observada puede deberse a la creciente demanda de medicam
 - Posibilidad de dispensación de medicamentos erróneos. El personal encargado debe realizar una confirmación de la entrega.
 - Se recomienda el uso de personal encargado para la supervisión de la operación del dispositivo,
 
----
-- 😎😎😎
+### Del cliente
+El cliente se encontrará con una interfaz amigable e intuitiva donde podrá hacer su inicio de sesión mediante un carnet o ingresando en la opción de número de documento. Al hacerlo, el sistema le informa la disponibilidad de los medicamentos en el lugar y en caso afirmativo, el cliente podrá confirmar la solicitud de entrega de medicamentos de bajo riesgo con los botones disponibles en la interfaz. Luego, el cliente podrá finalizar su sesión y recoger sus medicamentos en la zona de dispensación.
+
+![Falta la Img de Eduardo acá](linkimagen.png  "Boceto del prototipo funcional")
 
 ## Diagrama de bloques
 ![](https://raw.githubusercontent.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/main/Imagenes/Diagrama-bloques-P.-Embebidos.png "Diagrama de bloques que modela el sistema embebido")
