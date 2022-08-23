@@ -39,7 +39,7 @@ Este proyecto busca atacar una problemática conocida en el sector de la salud p
 ### Del cliente
 El cliente se encontrará con una interfaz amigable e intuitiva donde podrá hacer su inicio de sesión mediante un carnet o ingresando en la opción de número de documento. Al hacerlo, el sistema le informa la disponibilidad de los medicamentos en el lugar y en caso afirmativo, el cliente podrá confirmar la solicitud de entrega de medicamentos de bajo riesgo con los botones disponibles en la interfaz. Luego, el cliente podrá finalizar su sesión y recoger sus medicamentos en la zona de dispensación.
 
-![Falta la Img de Eduardo acá](linkimagen.png  "Boceto del prototipo funcional")
+![](https://github.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/blob/main/Imagenes/SE%20Smash_Rows.png  "Boceto del prototipo funcional")
 
 ## Diagrama de bloques
 ![](https://raw.githubusercontent.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/main/Imagenes/Diagrama-bloques-P.-Embebidos.png "Diagrama de bloques que modela el sistema embebido")
