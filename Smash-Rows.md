@@ -53,4 +53,4 @@ El cliente se encontrará con una interfaz amigable e intuitiva donde podrá hac
 ## Datasheets
 En este espacio encontrará los datasheets de los dispositivos empleados en el proyecto.
 
--[RFID-RC522](https://pdf1.alldatasheet.com/datasheet-pdf/view/227839/NXP/MFRC522.html)
+- [RFID-RC522](https://pdf1.alldatasheet.com/datasheet-pdf/view/227839/NXP/MFRC522.html)
