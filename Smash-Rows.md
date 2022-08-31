@@ -3,7 +3,7 @@
 - Sergio Andrés Guevara Contreras
 - Diego Alejandro Sánchez Mendoza
 - Eduardo Toro Bernal
-Este sitio se construyó usando [GitHub Pages](https://pages.github.com/).
+
 
 
 
