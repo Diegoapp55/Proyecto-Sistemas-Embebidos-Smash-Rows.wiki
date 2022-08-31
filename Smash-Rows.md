@@ -51,4 +51,6 @@ El cliente se encontrará con una interfaz amigable e intuitiva donde podrá hac
 ![](https://raw.githubusercontent.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/main/Imagenes/D.-Flujo-Sistemas-Embebidos.png  "Descripción de funcionamiento")
 
 ## Datasheets
+En este espacio encontrará los datasheets de los dispositivos empleados en el proyecto.
 
+[RFID-RC522](https://pdf1.alldatasheet.com/datasheet-pdf/view/227839/NXP/MFRC522.html)
