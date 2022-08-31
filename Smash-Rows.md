@@ -49,3 +49,6 @@ El cliente se encontrará con una interfaz amigable e intuitiva donde podrá hac
 
 ## Diagrama de flujo
 ![](https://raw.githubusercontent.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/main/Imagenes/D.-Flujo-Sistemas-Embebidos.png  "Descripción de funcionamiento")
+
+## Datasheets
+
