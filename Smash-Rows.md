@@ -62,7 +62,7 @@ En este espacio encontrará los datasheets de los dispositivos empleados en el p
 - [Motor paso a paso 28-BYJ-48](https://pdf1.alldatasheet.com/datasheet-pdf/view/1245086/ETC1/28BYJ48.html)
 - [Módulo Optoacoplador](https://pdf1.alldatasheet.com/datasheet-pdf/view/548661/TOSHIBA/TLP281-4.html)
 
-[//]: # (- [Batería de Litio - LIPO 18650](https://www.ineltro.ch/media/downloads/SAAItem/45/45958/36e3e7f3-2049-4adb-a2a7-79c654d92915.pdf)
-)
+<!-- - [Batería de Litio - LIPO 18650](https://www.ineltro.ch/media/downloads/SAAItem/45/45958/36e3e7f3-2049-4adb-a2a7-79c654d92915.pdf) -->
+
 
 
