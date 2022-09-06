@@ -56,8 +56,13 @@ El cliente se encontrará con una interfaz amigable e intuitiva donde podrá hac
 ## Datasheets
 En este espacio encontrará los datasheets de los dispositivos empleados en el proyecto.
 
+- [ESP-32 WROOM](https://pdf1.alldatasheet.com/datasheet-pdf/view/1179101/ESPRESSIF/ESP-WROOM-32.html)
 - [RFID-RC522](https://pdf1.alldatasheet.com/datasheet-pdf/view/227839/NXP/MFRC522.html)
 - [Puente H - L298N](https://leantec.es/wp-content/uploads/2019/05/LEANTEC-Documentacion-L298N-Rojo.pdf)
+- [Motor paso a paso 28-BYJ-48](https://pdf1.alldatasheet.com/datasheet-pdf/view/1245086/ETC1/28BYJ48.html)
 - [Módulo Optoacoplador](https://pdf1.alldatasheet.com/datasheet-pdf/view/548661/TOSHIBA/TLP281-4.html)
-- [Batería de Litio - LIPO 18650](https://www.ineltro.ch/media/downloads/SAAItem/45/45958/36e3e7f3-2049-4adb-a2a7-79c654d92915.pdf)
+
+[//]: # (- [Batería de Litio - LIPO 18650](https://www.ineltro.ch/media/downloads/SAAItem/45/45958/36e3e7f3-2049-4adb-a2a7-79c654d92915.pdf)
+)
+
 
