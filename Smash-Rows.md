@@ -51,11 +51,13 @@ El cliente se encontrará con una interfaz amigable e intuitiva donde podrá hac
 ![](https://raw.githubusercontent.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/main/Imagenes/D.-Flujo-Sistemas-Embebidos.png  "Descripción de funcionamiento")
 
 ## Diagrama de bloques ESP32
-![](https://raw.githubusercontent.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/main/Imagenes/Diagrama-de-bloques-ESP32.png  "Diagrama de bloques planteado.")
+![](https://github.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/blob/main/Imagenes/Diagrama-de-bloques-ESP32.png  "Diagrama de bloques planteado.")
 
 ## Datasheets
 En este espacio encontrará los datasheets de los dispositivos empleados en el proyecto.
 
 - [RFID-RC522](https://pdf1.alldatasheet.com/datasheet-pdf/view/227839/NXP/MFRC522.html)
 - [Puente H - L298N](https://leantec.es/wp-content/uploads/2019/05/LEANTEC-Documentacion-L298N-Rojo.pdf)
+- [Módulo Optoacoplador](https://pdf1.alldatasheet.com/datasheet-pdf/view/548661/TOSHIBA/TLP281-4.html)
 - [Batería de Litio - LIPO 18650](https://www.ineltro.ch/media/downloads/SAAItem/45/45958/36e3e7f3-2049-4adb-a2a7-79c654d92915.pdf)
+
