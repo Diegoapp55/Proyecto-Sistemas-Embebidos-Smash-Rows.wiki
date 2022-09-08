@@ -54,7 +54,7 @@ En el siguiente diagrama de flujo podrá observar el flujo de instrucciones y ac
 
 ## Diagrama de bloques ESP32
 En el siguiente diagrama de bloques podrá observar de forma más específica los diferentes puertos del ESP32 que se utilizaran para la conexión de los diferentes dispositivos. 
-![](https://github.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/blob/main/Imagenes/Diagrama-de-bloques-ESP32.png  "Diagrama de bloques planteado.")
+![](https://github.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/blob/main/Imagenes/ESP32_Blocks.png  "Diagrama de bloques planteado.")
 
 ## Datasheets
 En este espacio encontrará los datasheets de los dispositivos empleados en el proyecto.
