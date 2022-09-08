@@ -58,10 +58,11 @@ En este espacio encontrará los datasheets de los dispositivos empleados en el p
 
 - [ESP-32 WROOM](https://pdf1.alldatasheet.com/datasheet-pdf/view/1179101/ESPRESSIF/ESP-WROOM-32.html)
 - [RFID-RC522](https://pdf1.alldatasheet.com/datasheet-pdf/view/227839/NXP/MFRC522.html)
-- [Puente H - L298N](https://leantec.es/wp-content/uploads/2019/05/LEANTEC-Documentacion-L298N-Rojo.pdf)
+- [Driver - ULN2003](https://www.diodes.com/assets/Datasheets/ULN200xA.pdf)
 - [Motor paso a paso 28-BYJ-48](https://pdf1.alldatasheet.com/datasheet-pdf/view/1245086/ETC1/28BYJ48.html)
-- [Módulo Optoacoplador](https://pdf1.alldatasheet.com/datasheet-pdf/view/548661/TOSHIBA/TLP281-4.html)
-
+- [Módulo Optoacoplador](https://pdf1.alldatasheet.com/datasheet-pdf/view/32424/TOSHIBA/TLP281.html)
+- [Leds SMD](https://pdf1.alldatasheet.com/datasheet-pdf/view/245386/LUCKY-LIGHT/GB-SM1204.html)
+<!-- - [Pantalla OLED - 128O064D](https://www.vishay.com/docs/37902/oled128o064dbpp3n00000.pdf) -->
 <!-- - [Batería de Litio - LIPO 18650](https://www.ineltro.ch/media/downloads/SAAItem/45/45958/36e3e7f3-2049-4adb-a2a7-79c654d92915.pdf) -->
 
 
