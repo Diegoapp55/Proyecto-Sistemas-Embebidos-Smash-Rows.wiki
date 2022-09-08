@@ -45,12 +45,15 @@ El cliente se encontrará con una interfaz amigable e intuitiva donde podrá hac
 ![](https://github.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/blob/main/Imagenes/SE%20Smash_Rows.png  "Boceto del prototipo funcional")
 
 ## Diagrama de bloques
+En el siguiente diagrama de bloques podrá observar un primer acercamiento al planteamiento de las conexiones entre los diferentes dispositivos que se utilizaran en el proyecto. 
 ![](https://raw.githubusercontent.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/main/Imagenes/Diagrama-bloques-P.-Embebidos.png "Diagrama de bloques que modela el sistema embebido")
 
 ## Diagrama de flujo
+En el siguiente diagrama de flujo podrá observar el flujo de instrucciones y acciones que debe cumplir el sistema embebido desde la aplicación de usuario hasta las señales de activación para que los dispositivos cumplan con su función. 
 ![](https://raw.githubusercontent.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/main/Imagenes/D.-Flujo-Sistemas-Embebidos.png  "Descripción de funcionamiento")
 
 ## Diagrama de bloques ESP32
+En el siguiente diagrama de bloques podrá observar de forma más específica los diferentes puertos del ESP32 que se utilizaran para la conexión de los diferentes dispositivos. 
 ![](https://github.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/blob/main/Imagenes/Diagrama-de-bloques-ESP32.png  "Diagrama de bloques planteado.")
 
 ## Datasheets
