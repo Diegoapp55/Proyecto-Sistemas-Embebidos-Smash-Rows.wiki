@@ -68,5 +68,32 @@ En este espacio encontrará los datasheets de los dispositivos empleados en el p
 <!-- - [Pantalla OLED - 128O064D](https://www.vishay.com/docs/37902/oled128o064dbpp3n00000.pdf) -->
 <!-- - [Batería de Litio - LIPO 18650](https://www.ineltro.ch/media/downloads/SAAItem/45/45958/36e3e7f3-2049-4adb-a2a7-79c654d92915.pdf) -->
 
+## Diseño de la PCB en KiCad
 
+Para el diseño de la PCB se utilizó la herramienta KiCad, tomando de referencia los estándares de diseño recomendados por el docente. El proceso de diseño se dividió en 3 partes importantes:
+- Diseño de esquemáticos por etapas.
+- Interconexión de etapas y selección de huellas.
+- Enrutamiento y selección de zonas de ground.
+
+##Esquemático
+
+## Etapa de Potencia
+
+Se pensó en una única alimentación directa a un tomacorriente, dada la aplicación del proyecto. Se utilizó un Barrel Jack como entrada de energía, un diodo 1N4007 como rectificador, un condensador como filtro ante posibles ruidos y 2 reguladores de voltaje, ambos de 12V a 5V y 3.3V respectivamente. Estos voltajes se eligieron dada la alimentación requerida por los componentes que conformarán el sistema embebido. Adicionalmente, se utilizan condensadores a la salida por recomendación de los datasheets para asegurar estabilidad en dicha señal.
+
+(Imagen, pero a qué costo)
+
+## Etapa de Procesador
+
+El ESP32 es un microprocesador que requiere 3.3V de alimentación. Se le colocan condensadores de bypass a la entrada para eliminar armónicos de las señales múltiples que se usarán. Finalmente, se nombra cada pin buscando claridad sobre el uso que se le dará.
+
+(Imagen, pero a qué costo)
+
+NOTA: Notar que solo en la etapa de potencia se usaron variables globales. El resto de etapas usaron variables de tipo jerárquico.
+
+## Ruteo y selección de zonas GND
+
+Para el ruteo, se utilizó la opción de Espectra DSN, la cual fue de gran utilidad dada la cantidad de componentes que se manejó. Es importante mencionar que esta opción rutea las zonas de tierra, por lo que previo a su uso, se desconectaron dichs zonas para posteriormente asignar a la capa trasera de cobre las respectivas zonas de GND, donde fue necesario el uso de Vías para la correcta conexión.
+
+(Imagen, pero a qué costo)
 
