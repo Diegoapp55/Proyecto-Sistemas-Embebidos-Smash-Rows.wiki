@@ -77,6 +77,7 @@ Para el diseño de la PCB se utilizó la herramienta KiCad, tomando de referenci
 
 ##Esquemático
 
+![](https://github.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/blob/f5fb040bb86a0d20f0eb1abb804a5895498a1d0e/Imagenes/Esquem%C3%A1tico_SE/esquematico_bloques.png)
 ## Etapa de Potencia
 
 Se pensó en una única alimentación directa a un tomacorriente, dada la aplicación del proyecto. Se utilizó un Barrel Jack como entrada de energía, un diodo 1N4007 como rectificador, un condensador como filtro ante posibles ruidos y 2 reguladores de voltaje, ambos de 12V a 5V y 3.3V respectivamente. Estos voltajes se eligieron dada la alimentación requerida por los componentes que conformarán el sistema embebido. Adicionalmente, se utilizan condensadores a la salida por recomendación de los datasheets para asegurar estabilidad en dicha señal.
