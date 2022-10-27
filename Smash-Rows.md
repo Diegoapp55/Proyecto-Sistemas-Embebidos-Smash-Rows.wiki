@@ -98,7 +98,8 @@ NOTA: Notar que solo en la etapa de potencia se usaron variables globales. El re
 ![](https://github.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/blob/f5fb040bb86a0d20f0eb1abb804a5895498a1d0e/Imagenes/Esquem%C3%A1tico_SE/RFID_esquematico.png)
 
 ## Etapa de motores
-![](I[magenes/Esquemático_SE/motores_esquematico.png)](https://github.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/blob/f5fb040bb86a0d20f0eb1abb804a5895498a1d0e/Imagenes/Esquem%C3%A1tico_SE/motores_esquematico.png)
+![](https://github.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/blob/f5fb040bb86a0d20f0eb1abb804a5895498a1d0e/Imagenes/Esquem%C3%A1tico_SE/motores_esquematico.png)
+
 ## Ruteo y selección de zonas GND
 
 Para el ruteo, se utilizó la opción de Espectra DSN, la cual fue de gran utilidad dada la cantidad de componentes que se manejó. Es importante mencionar que esta opción rutea las zonas de tierra, por lo que previo a su uso, se desconectaron dichs zonas para posteriormente asignar a la capa trasera de cobre las respectivas zonas de GND, donde fue necesario el uso de Vías para la correcta conexión.
