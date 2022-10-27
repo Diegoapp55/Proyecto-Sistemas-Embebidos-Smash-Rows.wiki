@@ -93,6 +93,7 @@ El ESP32 es un microprocesador que requiere 3.3V de alimentación. Se le colocan
 NOTA: Notar que solo en la etapa de potencia se usaron variables globales. El resto de etapas usaron variables de tipo jerárquico.
 
 ## Etapa RFID
+
 ![](Imagenes/Esquemático_SE/RFID_esquematico.png)
 
 ## Etapa de motores
