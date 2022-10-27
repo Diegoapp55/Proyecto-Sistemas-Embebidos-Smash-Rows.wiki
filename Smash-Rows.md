@@ -75,23 +75,28 @@ Para el diseño de la PCB se utilizó la herramienta KiCad, tomando de referenci
 - Interconexión de etapas y selección de huellas.
 - Enrutamiento y selección de zonas de ground.
 
-##Esquemático
+## Esquemático
 
 ![](https://github.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/blob/f5fb040bb86a0d20f0eb1abb804a5895498a1d0e/Imagenes/Esquem%C3%A1tico_SE/esquematico_bloques.png)
 ## Etapa de Potencia
 
 Se pensó en una única alimentación directa a un tomacorriente, dada la aplicación del proyecto. Se utilizó un Barrel Jack como entrada de energía, un diodo 1N4007 como rectificador, un condensador como filtro ante posibles ruidos y 2 reguladores de voltaje, ambos de 12V a 5V y 3.3V respectivamente. Estos voltajes se eligieron dada la alimentación requerida por los componentes que conformarán el sistema embebido. Adicionalmente, se utilizan condensadores a la salida por recomendación de los datasheets para asegurar estabilidad en dicha señal.
 
-(Imagen, pero a qué costo)
+![](Imagenes/Esquemático_SE/potencia_esquematico.png)
 
 ## Etapa de Procesador
 
 El ESP32 es un microprocesador que requiere 3.3V de alimentación. Se le colocan condensadores de bypass a la entrada para eliminar armónicos de las señales múltiples que se usarán. Finalmente, se nombra cada pin buscando claridad sobre el uso que se le dará.
 
-(Imagen, pero a qué costo)
+![](Imagenes/Esquemático_SE/programacion_esquematico.png)
 
 NOTA: Notar que solo en la etapa de potencia se usaron variables globales. El resto de etapas usaron variables de tipo jerárquico.
 
+## Etapa RFID
+![](Imagenes/Esquemático_SE/RFID_esquematico.png)
+
+## Etapa de motores
+![](Imagenes/Esquemático_SE/motores_esquematico.png)
 ## Ruteo y selección de zonas GND
 
 Para el ruteo, se utilizó la opción de Espectra DSN, la cual fue de gran utilidad dada la cantidad de componentes que se manejó. Es importante mencionar que esta opción rutea las zonas de tierra, por lo que previo a su uso, se desconectaron dichs zonas para posteriormente asignar a la capa trasera de cobre las respectivas zonas de GND, donde fue necesario el uso de Vías para la correcta conexión.
