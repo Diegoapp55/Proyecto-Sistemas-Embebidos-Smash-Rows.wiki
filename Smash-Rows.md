@@ -89,6 +89,7 @@ Se pensó en una única alimentación directa a un tomacorriente, dada la aplica
 El ESP32 es un microprocesador que requiere 3.3V de alimentación. Se le colocan condensadores de bypass a la entrada para eliminar armónicos de las señales múltiples que se usarán. Finalmente, se nombra cada pin buscando claridad sobre el uso que se le dará.
 
 ![](Imagenes/Esquemático_SE/programacion_esquematico.png)
+![](Imagenes/Esquemático_SE/potencia_esquematico.png)
 
 NOTA: Notar que solo en la etapa de potencia se usaron variables globales. El resto de etapas usaron variables de tipo jerárquico.
 
