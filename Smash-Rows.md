@@ -102,7 +102,7 @@ NOTA: Notar que solo en la etapa de potencia se usaron variables globales. El re
 
 ## Ruteo y selección de zonas GND
 
-Para el ruteo, se utilizó la opción de Espectra DSN, la cual fue de gran utilidad dada la cantidad de componentes que se manejó. Es importante mencionar que esta opción rutea las zonas de tierra, por lo que previo a su uso, se desconectaron dichs zonas para posteriormente asignar a la capa trasera de cobre las respectivas zonas de GND, donde fue necesario el uso de Vías para la correcta conexión.
+Para el ruteo, se utilizó la opción de Espectra DSN, la cual fue de gran utilidad dada la cantidad de componentes que se manejó. Es importante mencionar que esta opción rutea las zonas de tierra, por lo que previo a su uso, se desconectaron dichas zonas para posteriormente asignar a la capa trasera de cobre las respectivas zonas de GND, donde fue necesario el uso de Vías para la correcta conexión.
 
 ![](https://github.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/blob/8ca4646c4c157faf625dc14d795ad397bd3cc1c2/Imagenes/Ruteo/F_Cu.png)
 
