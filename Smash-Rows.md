@@ -107,3 +107,7 @@ Para el ruteo, se utilizó la opción de Espectra DSN, la cual fue de gran utili
 ![](https://github.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/blob/8ca4646c4c157faf625dc14d795ad397bd3cc1c2/Imagenes/Ruteo/F_Cu.png)
 
 ![](https://github.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/blob/8ca4646c4c157faf625dc14d795ad397bd3cc1c2/Imagenes/Ruteo/B_Cu.png)
+
+
+
+Recordar: Explicar las dificultades enfrentadas. Analizar porqué no funcionaron.
