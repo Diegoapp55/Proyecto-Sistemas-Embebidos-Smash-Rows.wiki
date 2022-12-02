@@ -121,6 +121,18 @@ Fotaza lol
 
 ## Fase de Soldadura
 
-Luego de realizar la compra de todos los componentes, se realizó la etapa de soldado. Para ello se contó con la ayuda de Alexa en los laboratorios de mecatrónica. 
+Luego de realizar la compra de todos los componentes, se realizó la etapa de soldado. Para ello se contó con la ayuda de Alexa en los laboratorios de mecatrónica. Allí, inicialmente se soldó la ESP32 en un horno, y luego el resto de los componentes. Al finalizar este proceso, se hizo un lavado de la PCB con alcohol. La placa con los componentes soldados se muestra a continuación:
+
+Fotaza xd
+
+## Primera fase de pruebas
+
+Se realizaron pruebas de continuidad para confirmar que las conexiones estuvieran correctas y para descartar cualquier corto. Luego, se aplicó voltaje a la placa. En el primer intento, todo parecía en orden, pero luego de unos segundos, uno de los LED destelló muy fuerte, por lo que se desconectó la placa. Se realizaron pruebas, donde lamentablemente se confirmó que se quemó la ESP32. Se verificó al observar que había continuidad entre la alimentación y la tierra del componente.
+Luego de esto, tocó retirar la ESP32 de la placa, aplicando calor localizada. Como fallo en el primer intento, fue que no se siguió una metodología correcta para revisar la alimentación.
+Se deben seguir las siguientes recomendaciones:
+
+## Segunda fase de pruebas
+
+Cine
 
 Recordar: Explicar las dificultades enfrentadas. Analizar porqué no funcionaron.
