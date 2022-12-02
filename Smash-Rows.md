@@ -108,6 +108,19 @@ Para el ruteo, se utilizó la opción de Espectra DSN, la cual fue de gran utili
 
 ![](https://github.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/blob/8ca4646c4c157faf625dc14d795ad397bd3cc1c2/Imagenes/Ruteo/B_Cu.png)
 
+## Compra de la PCB y de los materiales
 
+Luego de tener listos los archivos .gerber, se realizó una búsqueda de distintas empresas que realizaran la PCB. Luego de varias cotizaciones, se decidió realizar la compra en la página xxxxxxxxxxxx.
+A continuación se muestra el comprobante de la compra:
+
+Foto lol
+
+Adicionalmente, la cotización de los materiales se realizó en tiendas de electrónica ubicadas en Bogotá. A continuación se presenta la lista de los materiales revisados con su tienda respectiva.
+
+Fotaza lol
+
+## Fase de Soldadura
+
+Luego de realizar la compra de todos los componentes, se realizó la etapa de soldado. Para ello se contó con la ayuda de Alexa en los laboratorios de mecatrónica. 
 
 Recordar: Explicar las dificultades enfrentadas. Analizar porqué no funcionaron.
