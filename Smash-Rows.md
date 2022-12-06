@@ -153,11 +153,24 @@ Hagan esta sección, yo safo. Att: Raúl
 
 ## Diseño de la caja
 
-Para el diseño de la caja, se tomó como punto de partida la medición de los componentes que estarían dentro de ella. Así, se realizaron mediciones de nuestra placa, un Arduino UNO y una protoboard. Con eso en cuenta, decidimos que lo mejor sería hacer un contenedor de 20cm X 20cm X Rcm.
-Para ello, usamos la herramienta online MakerCase, la cual nos permitió exportar en formato svg, y con ella tendríamos un buen punto de partida.
+Para el diseño de la caja, se tomó como punto de partida la medición de los componentes que estarían dentro de ella. Así, se realizaron mediciones de nuestra placa, un Arduino UNO y una protoboard. Con eso en cuenta, decidimos que lo mejor sería hacer un contenedor de 20cm X 20cm X 4.5cm. Para ello, usamos la herramienta online MakerCase, la cual nos permitió exportar en formato svg, y con ella tendríamos un buen punto de partida.
 ![]()
 
-Posteriormente, se realizó en Illustrator la colocación de todos los agujeros que llevaría la caja, revisando siempre que las medidas fueran las adecuadas para las salidas de los componentes. Adicionalmente, se añadieron las imágenes que se querían 
+Posteriormente, se realizó en Illustrator la colocación de todos los agujeros que llevaría la caja, revisando siempre que las medidas fueran las adecuadas para las salidas de los componentes. Adicionalmente, se añadieron las imágenes que se querían colocar en la caja, luego de vectorizarlas.
+![]()
+
+Luego de terminado el diseño, se exportó como dwg y se abrió en AutoCAD, donde se pudo hacer la separación entre las capas que serían de corte y las de grabado. Así finalmente se pudo exportar el PDF que nos permitió realizar el corte de la caja.
+![]()
+
+Finalmente, el resultado de la caja con los componentes montados es el siguiente:
+![]()
+
+## Dificultades
+Durante el desarrollo del proyecto, presentamos varias dificultades. Entre esas está un fallo con la PCB. Al realizar las pruebas de conexión siempre se presentaba un corto, que resultó dañando la ESP32. Revisando se pudo comprobar que...
+
+## Proyección y Trazabilidad
+A futuro, entre las tareas que se pueden realizar con el proyecto está la corrección de los errores de la PCB. Especialmente en la etapa de potencia, donde al momento de realizar el diseño se tuvieron dificultades, pues aún ningún miembro del equipo había cursado la materia.
+Adicionalmente, se pueden seguir añadiendo más funcionalidades, por ejemplo: 
 
 Referencias:
 https://consultorsalud.com/usuarios-eps-de-cajas-de-compensacion-familiar/
