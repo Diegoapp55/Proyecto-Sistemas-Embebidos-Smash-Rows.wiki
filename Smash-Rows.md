@@ -145,6 +145,11 @@ Recordar: Explicar las dificultades enfrentadas. Analizar porqué no funcionaron
 
 oilo, borre esta sección de segunda fase
 
+## Diseño de la aplicación
+Hagan esta sección, yo safo. Att: Raúl
+
+## Diseño de la caja
+Hagan esta sección, yo safo. Att: Raúl
 
 Referencias:
 https://consultorsalud.com/usuarios-eps-de-cajas-de-compensacion-familiar/
