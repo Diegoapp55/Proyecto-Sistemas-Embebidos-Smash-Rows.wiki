@@ -129,7 +129,7 @@ Adicionalmente, la cotización de los materiales se realizó en tiendas de elect
 
 Luego de realizar la compra de todos los componentes, se realizó la etapa de soldado. Para ello se contó con la ayuda de Alexa en los laboratorios de mecatrónica. Allí, inicialmente se soldó la ESP32 en un horno, y luego el resto de los componentes. Al finalizar este proceso, se hizo un lavado de la PCB con alcohol. La placa con los componentes soldados se muestra a continuación:
 
-Fotaza xd
+![](https://github.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/blob/01aa4586d8fcf6e09132b05178a7a831bb048921/Imagenes/placa_soldada.png)
 
 ## Primera fase de pruebas
 
@@ -142,6 +142,8 @@ Se deben seguir las siguientes recomendaciones:
 Cine
 
 Recordar: Explicar las dificultades enfrentadas. Analizar porqué no funcionaron.
+
+oilo, borre esta sección de segunda fase
 
 
 Referencias:
