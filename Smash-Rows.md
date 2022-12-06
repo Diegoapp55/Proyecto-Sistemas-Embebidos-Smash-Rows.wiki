@@ -110,14 +110,13 @@ Para el ruteo, se utilizó la opción de Espectra DSN, la cual fue de gran utili
 
 ## Compra de la PCB y de los materiales
 
-Luego de tener listos los archivos .gerber, se realizó una búsqueda de distintas empresas que realizaran la PCB. Luego de varias cotizaciones, se decidió realizar la compra en la página xxxxxxxxxxxx.
-A continuación se muestra el comprobante de la compra:
+Luego de tener listos los archivos .gerber, se realizó una búsqueda de distintas empresas que realizaran la PCB. Luego de varias cotizaciones, se decidió realizar la compra con la empresa JLCPCB. A continuación se muestra el comprobante de la compra:
 
-Foto lol
+![](https://github.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/blob/29b27ae9c4b38a266ce8ee3622f850956fe88aac/Imagenes/orden_compra.png)
 
 Adicionalmente, la cotización de los materiales se realizó en tiendas de electrónica ubicadas en Bogotá. A continuación se presenta la lista de los materiales revisados con su tienda respectiva.
 
-Fotaza lol
+![](https://github.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/blob/251e3a0e5c4248b9550ffe62f75bdbda903aeebb/Imagenes/lista_compras.png)
 
 ## Fase de Soldadura
 
