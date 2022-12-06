@@ -152,7 +152,12 @@ Recordar: Explicar las dificultades enfrentadas. Analizar porqué no funcionaron
 Hagan esta sección, yo safo. Att: Raúl
 
 ## Diseño de la caja
-Hagan esta sección, yo safo. Att: Raúl
+
+Para el diseño de la caja, se tomó como punto de partida la medición de los componentes que estarían dentro de ella. Así, se realizaron mediciones de nuestra placa, un Arduino UNO y una protoboard. Con eso en cuenta, decidimos que lo mejor sería hacer un contenedor de 20cm X 20cm X Rcm.
+Para ello, usamos la herramienta online MakerCase, la cual nos permitió exportar en formato svg, y con ella tendríamos un buen punto de partida.
+![]()
+
+Posteriormente, se realizó en Illustrator la colocación de todos los agujeros que llevaría la caja, revisando siempre que las medidas fueran las adecuadas para las salidas de los componentes. Adicionalmente, se añadieron las imágenes que se querían 
 
 Referencias:
 https://consultorsalud.com/usuarios-eps-de-cajas-de-compensacion-familiar/
