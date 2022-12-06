@@ -114,9 +114,16 @@ Luego de tener listos los archivos .gerber, se realizó una búsqueda de distint
 
 ![](https://github.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/blob/29b27ae9c4b38a266ce8ee3622f850956fe88aac/Imagenes/orden_compra.png)
 
+Luego de varios días, se recibió la PCB correspondiente.
+
+![](https://github.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/blob/d690a6c60bc4f015e4ee4c019e75658f4caef9dc/Imagenes/pcb_frontal.jpg)
+
+![](https://github.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/blob/d690a6c60bc4f015e4ee4c019e75658f4caef9dc/Imagenes/pcb_trasera.jpg)
+
 Adicionalmente, la cotización de los materiales se realizó en tiendas de electrónica ubicadas en Bogotá. A continuación se presenta la lista de los materiales revisados con su tienda respectiva.
 
 ![](https://github.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/blob/251e3a0e5c4248b9550ffe62f75bdbda903aeebb/Imagenes/lista_compras.png)
+
 
 ## Fase de Soldadura
 
