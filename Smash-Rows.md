@@ -134,14 +134,19 @@ Luego de realizar la compra de todos los componentes, se realizó la etapa de so
 ## Primera fase de pruebas
 
 Se realizaron pruebas de continuidad para confirmar que las conexiones estuvieran correctas y para descartar cualquier corto. Luego, se aplicó voltaje a la placa. En el primer intento, todo parecía en orden, pero luego de unos segundos, uno de los LED destelló muy fuerte, por lo que se desconectó la placa. Se realizaron pruebas, donde lamentablemente se confirmó que se quemó la ESP32. Se verificó al observar que había continuidad entre la alimentación y la tierra del componente.
-Luego de esto, tocó retirar la ESP32 de la placa, aplicando calor localizada. Como fallo en el primer intento, fue que no se siguió una metodología correcta para revisar la alimentación.
+Luego de esto, tocó retirar la ESP32 de la placa, aplicando calor localizada. Como error en el primer intento, no se siguió una metodología correcta para revisar la alimentación.
 Se deben seguir las siguientes recomendaciones:
+* Inicialmente, se debe soldar reguladores únicamente y probar que los valores de tensión de salida son los deseados.
+* Probar el pull de los pulsadores, revisando que su salida sea baja al no presionarlos y alta al presionarlos.
+* Revisar el aislamiento de los pines e islas, para confimar que están bien polarizados.
+* Soldar la ESP32. Verificar su funcionamiento al conectarla al adaptador UART y oprimiendo el botón de RESET, seguidamente se debe revisar la consola.
+* Finalmente, luego de este proceso, se sueldan los demás componentes.
 
 ## Segunda fase de pruebas
-Dado lo anterior, se procedió a realizar las pruebas de código con la tarjeta de desarrollo ESP32,cabe mencionar que para programar la ESP32 se decidió utilizar el sistema operativo Zephyr, que nos permitiera ir probando el código de nuestro sistema, con esta pudimos obtener el funcionamiento de los motores y del RFID, sin embargo para el uso del RFID tuvimos que apoyarnos con un ARDUINO UNO, y dado las limitaciones en tiempo se decidió realizar el proyecto con dicha tarjeta de desarrollo.
-
+Dado lo anterior, se procedió a realizar las pruebas de código con la tarjeta de desarrollo ESP32, cabe mencionar que para programar la ESP32 se decidió utilizar el sistema operativo Zephyr, que nos permitiera ir probando el código de nuestro sistema. Con esta pudimos obtener el funcionamiento de los motores y del RFID, sin embargo para el uso del RFID tuvimos que apoyarnos con un ARDUINO UNO, y dadas las limitaciones en tiempo, se decidió realizar el proyecto con dicha tarjeta de desarrollo.
 
 Recordar: Explicar las dificultades enfrentadas. Analizar porqué no funcionaron.
+
 
 ## Diseño de la aplicación
 Hagan esta sección, yo safo. Att: Raúl
