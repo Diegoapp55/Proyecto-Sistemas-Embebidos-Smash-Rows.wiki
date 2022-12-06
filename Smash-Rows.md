@@ -4,7 +4,7 @@
 - Diego Alejandro Sánchez Mendoza
 - Eduardo Toro Bernal
 
-
+![](https://github.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/blob/791833c79e3f0763105ecee6283dce88860c72be/Imagenes/MASH%202.png)
 
 
 ## Descripción de la Problemática
