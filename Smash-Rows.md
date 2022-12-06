@@ -94,7 +94,7 @@ El ESP32 es un microprocesador que requiere 3.3V de alimentación. Se le colocan
 NOTA: Notar que solo en la etapa de potencia se usaron variables globales. El resto de etapas usaron variables de tipo jerárquico.
 
 ## Etapa RFID
-
+Conectamos la alimentación y los gpio necesarios para comunicar la ESP32 con el RFID RC522 a través del protocolo SPI.
 ![](https://github.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/blob/f5fb040bb86a0d20f0eb1abb804a5895498a1d0e/Imagenes/Esquem%C3%A1tico_SE/RFID_esquematico.png)
 
 ## Etapa de motores
@@ -138,12 +138,11 @@ Luego de esto, tocó retirar la ESP32 de la placa, aplicando calor localizada. C
 Se deben seguir las siguientes recomendaciones:
 
 ## Segunda fase de pruebas
-
-Cine
+Dado lo anterior, se procedió a realizar las pruebas de código con la tarjeta de desarrollo ESP32, que nos permitiera ir probando el código de nuestro sistema, con esta pudimos obtener el funcionamiento de los motores y del RFID, sin embargo para el uso del RFID tuvimos que apoyarnos con un ARDUINO UNO, y dado las limitaciones en tiempo se decidió realizar el proyecto con dicha tarjeta de desarrollo.
 
 Recordar: Explicar las dificultades enfrentadas. Analizar porqué no funcionaron.
 
-oilo, borre esta sección de segunda fase
+
 
 ## Diseño de la aplicación
 Hagan esta sección, yo safo. Att: Raúl
