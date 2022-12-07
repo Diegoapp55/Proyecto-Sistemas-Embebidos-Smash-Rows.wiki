@@ -207,6 +207,10 @@ También tuvimos dificultades para implementar todas las funcionalidades propues
 A futuro, entre las tareas que se pueden realizar con el proyecto está la corrección de los errores de la PCB. Especialmente en la etapa de potencia, donde al momento de realizar el diseño se tuvieron dificultades, pues aún ningún miembro del equipo había cursado la materia.
 Adicionalmente, se pueden seguir añadiendo más funcionalidades, por ejemplo: Reconocimiento del usuario y relación con sus medicamentos asociados, escalabilidad al número de dispensadores activos, lo que permita aumentar la cantidad de productos, mejoras en la implementación de todos los bloques, para que la lógica de la programación sea más robusta.
 
+## Pruebas de funcionamiento
+
+<https://drive.google.com/drive/folders/1b6EOc5QzwecZvK2EodVcV5j4JyUsf6Fk?usp=sharing>
+
 Referencias:
 * https://consultorsalud.com/usuarios-eps-de-cajas-de-compensacion-familiar/
 * https://docs.zephyrproject.org/latest/
