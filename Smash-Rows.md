@@ -179,20 +179,21 @@ Para el diseño de la caja, se tomó como punto de partida la medición de los c
 ![]()
 
 Posteriormente, se realizó en Illustrator la colocación de todos los agujeros que llevaría la caja, revisando siempre que las medidas fueran las adecuadas para las salidas de los componentes. Adicionalmente, se añadieron las imágenes que se querían colocar en la caja, luego de vectorizarlas.
-![]()
+![](https://github.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/blob/01aa4586d8fcf6e09132b05178a7a831bb048921/Imagenes/)
 
 Luego de terminado el diseño, se exportó como dwg y se abrió en AutoCAD, donde se pudo hacer la separación entre las capas que serían de corte y las de grabado. Así finalmente se pudo exportar el PDF que nos permitió realizar el corte de la caja.
-![]()
+![](https://github.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/blob/01aa4586d8fcf6e09132b05178a7a831bb048921/Imagenes/)
 
 Finalmente, el resultado de la caja con los componentes montados es el siguiente:
-![]()
+![](https://github.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/blob/01aa4586d8fcf6e09132b05178a7a831bb048921/Imagenes/)
 
 ## Dificultades
-Durante el desarrollo del proyecto, presentamos varias dificultades. Entre esas está un fallo con la PCB. Al realizar las pruebas de conexión siempre se presentaba un corto, que resultó dañando la ESP32. Revisando se pudo comprobar que...
+Durante el desarrollo del proyecto, presentamos varias dificultades. Entre esas está un fallo con la PCB. Al realizar las pruebas de conexión siempre se presentaba un corto, que resultó dañando la ESP32. Revisando se pudo comprobar que había un fallo en la sección de potencia, donde los reguladores no estaban cumpliendo correctamente su función.
+También tuvimos dificultades para implementar todas las funcionalidades propuestas en un principio. Se pudo realizar el código de los motores en Zephyr, el llamado de una bandera por un pin GPIO para la comunicación con el módulo RFID y el acceso a un servicio. Sin embargo, queda pendiente poder realizar una mejor conexión entre los módulos, para que la lógica sea la deseada, donde el servicio al que se acceda sea la aplicación desarrollada. Esto incluye también la implementación del RFID pero no mediante el uso de Arduino sino directamente desde Zephyr.
 
 ## Proyección y Trazabilidad
 A futuro, entre las tareas que se pueden realizar con el proyecto está la corrección de los errores de la PCB. Especialmente en la etapa de potencia, donde al momento de realizar el diseño se tuvieron dificultades, pues aún ningún miembro del equipo había cursado la materia.
-Adicionalmente, se pueden seguir añadiendo más funcionalidades, por ejemplo: 
+Adicionalmente, se pueden seguir añadiendo más funcionalidades, por ejemplo: Reconocimiento del usuario y relación con sus medicamentos asociados, escalabilidad al número de dispensadores activos, lo que permita aumentar la cantidad de productos, mejoras en la implementación de todos los bloques, para que la lógica de la programación sea más robusta.
 
 Referencias:
 https://consultorsalud.com/usuarios-eps-de-cajas-de-compensacion-familiar/
