@@ -115,6 +115,10 @@ Para el ruteo, se utilizó la opción de Espectra DSN, la cual fue de gran utili
 
 ![](https://github.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/blob/8ca4646c4c157faf625dc14d795ad397bd3cc1c2/Imagenes/Ruteo/B_Cu.png)
 
+Finalmente, así quedó la placa previa a la fabricación:
+
+![]()
+
 ## Compra de la PCB y de los materiales
 
 Luego de tener listos los archivos .gerber, se realizó una búsqueda de distintas empresas que realizaran la PCB. Luego de varias cotizaciones, se decidió realizar la compra con la empresa JLCPCB. A continuación se muestra el comprobante de la compra:
@@ -205,4 +209,7 @@ A futuro, entre las tareas que se pueden realizar con el proyecto está la corre
 Adicionalmente, se pueden seguir añadiendo más funcionalidades, por ejemplo: Reconocimiento del usuario y relación con sus medicamentos asociados, escalabilidad al número de dispensadores activos, lo que permita aumentar la cantidad de productos, mejoras en la implementación de todos los bloques, para que la lógica de la programación sea más robusta.
 
 Referencias:
-https://consultorsalud.com/usuarios-eps-de-cajas-de-compensacion-familiar/
+* https://consultorsalud.com/usuarios-eps-de-cajas-de-compensacion-familiar/
+* https://docs.zephyrproject.org/latest/
+* https://gitlab.com/johnnycubides/zephyros-esp32-sample
+* Allende, S., Gibellini, F., Sistema Operativo Linux: Teoría y práctica. 2° Edición. REUN, 2018.
