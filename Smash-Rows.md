@@ -94,13 +94,17 @@ El ESP32 es un microprocesador que requiere 3.3V de alimentación. Se le colocan
 NOTA: Notar que solo en la etapa de potencia se usaron variables globales. El resto de etapas usaron variables de tipo jerárquico.
 
 ## Etapa RFID
+
 Conectamos la alimentación y los gpio necesarios para comunicar la ESP32 con el RFID RC522 a través del protocolo SPI.
+
 ![](https://github.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/blob/f5fb040bb86a0d20f0eb1abb804a5895498a1d0e/Imagenes/Esquem%C3%A1tico_SE/RFID_esquematico.png)
 
 ## Etapa de motores
+
 Se diseñó inspirada en las conexiones necesarias para trabajar con motores paso a paso vistas en semestres anteriores, esto es, conectando el motor a su driver (Transistores Darlington dentro del módulo ULN2003 y este a su vez a un módulo optoacoplador basado en el optoacoplador de 4 canales TLP281, el cual tiene como propósito aislar los motores del resto del sistema, ,para que, en caso de requerir demasiada corriente porque los motores se traban o bien se les obliga a mover una carga mayor a la esperada, no se quemen el resto de componentes por ese exceso de corriente, sino que solo se dañe ese módulo.
 
 Los condensadores y resistencias se eligieron tal cual los que vienen en los módulos para Arduino de estos circuitos, con la excepción de que, para los módulos optoacopladores, se cambiaron los transistores a unos de tipo PNP, para que estos no estén consumiendo energía en todo momento y además, para que, en caso de que un motor falle o bien se dañe, no se corra el riesgo de dispensar medicamentos en cualquier momento por error, por ejemplo.
+
 ![](https://github.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/blob/f5fb040bb86a0d20f0eb1abb804a5895498a1d0e/Imagenes/Esquem%C3%A1tico_SE/motores_esquematico.png)
 
 ## Ruteo y selección de zonas GND
