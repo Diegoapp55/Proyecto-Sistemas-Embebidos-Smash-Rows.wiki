@@ -182,10 +182,10 @@ Posteriormente, se realizó en Illustrator la colocación de todos los agujeros 
 ![](https://github.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/blob/01aa4586d8fcf6e09132b05178a7a831bb048921/Imagenes/Illustrator.png)
 
 Luego de terminado el diseño, se exportó como dwg y se abrió en AutoCAD, donde se pudo hacer la separación entre las capas que serían de corte y las de grabado. Así finalmente se pudo exportar el PDF que nos permitió realizar el corte de la caja.
-![](https://github.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/blob/01aa4586d8fcf6e09132b05178a7a831bb048921/Imagenes/PDFCaja)
+![](https://github.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/blob/01aa4586d8fcf6e09132b05178a7a831bb048921/Imagenes/PDFCaja.png)
 
 Finalmente, el resultado de la caja con los componentes montados es el siguiente:
-![](https://github.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/blob/01aa4586d8fcf6e09132b05178a7a831bb048921/Imagenes/cajaaaaja.png)
+![](https://github.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/blob/01aa4586d8fcf6e09132b05178a7a831bb048921/Imagenes/caaaaja.png)
 
 ## Dificultades
 Durante el desarrollo del proyecto, presentamos varias dificultades. Entre esas está un fallo con la PCB. Al realizar las pruebas de conexión siempre se presentaba un corto, que resultó dañando la ESP32. Revisando se pudo comprobar que había un fallo en la sección de potencia, donde los reguladores no estaban cumpliendo correctamente su función.
