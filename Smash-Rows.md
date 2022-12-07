@@ -182,7 +182,11 @@ Además, hay un apartado especial de configuración el cuál da acceso solo a pe
 
 ## Diseño de la caja
 
-Para el diseño de la caja, se tomó como punto de partida la medición de los componentes que estarían dentro de ella. Así, se realizaron mediciones de nuestra placa, un Arduino UNO y una protoboard. Con eso en cuenta, decidimos que lo mejor sería hacer un contenedor de 20cm X 20cm X 4.5cm. Para ello, usamos la herramienta online MakerCase, la cual nos permitió exportar en formato svg, y con ella tendríamos un buen punto de partida.
+Para el diseño de la caja, se tomó como punto de partida la medición de los componentes que estarían dentro de ella. Así, se realizaron mediciones de nuestra placa, un Arduino UNO y una protoboard. Con eso en cuenta, decidimos que lo mejor sería hacer un contenedor de 20cm X 20cm X 4.5cm; proyectando el diseño de acuerdo al boceto acordado previamente.
+
+**Falta imagen del boceto**
+
+Como ayuda para la generación de los archivos de corte láser, usamos la herramienta online MakerCase, la cual nos permitió exportar en formato svg, y con ella tendríamos un buen punto de partida.
 ![](https://github.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/blob/main/Imagenes/cajaautocad.png)
 
 Posteriormente, se realizó en Illustrator la colocación de todos los agujeros que llevaría la caja, revisando siempre que las medidas fueran las adecuadas para las salidas de los componentes. Adicionalmente, se añadieron las imágenes que se querían colocar en la caja, luego de vectorizarlas.
