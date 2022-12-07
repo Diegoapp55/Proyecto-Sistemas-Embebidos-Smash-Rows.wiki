@@ -117,7 +117,7 @@ Para el ruteo, se utilizó la opción de Espectra DSN, la cual fue de gran utili
 
 Finalmente, así quedó la placa previa a la fabricación:
 
-![]()
+![](https://github.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/blob/main/Imagenes/Visor.png)
 
 ## Compra de la PCB y de los materiales
 
