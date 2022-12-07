@@ -152,8 +152,6 @@ Se deben seguir las siguientes recomendaciones:
 ## Segunda fase de pruebas
 Dado lo anterior, se procedió a realizar las pruebas de código con la tarjeta de desarrollo ESP32, cabe mencionar que para programar la ESP32 se decidió utilizar el sistema operativo Zephyr, que nos permitiera ir probando el código de nuestro sistema. Con esta pudimos obtener el funcionamiento de los motores y del RFID, sin embargo para el uso del RFID tuvimos que apoyarnos con un ARDUINO UNO, y dadas las limitaciones en tiempo, se decidió realizar el proyecto con dicha tarjeta de desarrollo.
 
-Recordar: Explicar las dificultades enfrentadas. Analizar porqué no funcionaron.
-
 
 ## Diseño de la aplicación
 Para el diseño de la aplicación se utilizó el entorno de desarrollo de Android Studio y se programó con el lenguaje JAVA. Al correr la aplicación en cualquier dispositivo Android se podrá observar la siguiente interfaz principal: 
