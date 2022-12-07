@@ -1,11 +1,3 @@
-## Integrantes
-- Raúl Andrés Guzmán Mayorga
-- Sergio Andrés Guevara Contreras
-- Diego Alejandro Sánchez Mendoza
-- Eduardo Toro Bernal
-
-![70px](https://github.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/blob/791833c79e3f0763105ecee6283dce88860c72be/Imagenes/MASH%202.png)
-
 ## Brochure
 
 ![100px](https://github.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/blob/main/Imagenes/Smash%20Rows%20-%20Sistemas%20Embebidos.png)
@@ -46,6 +38,10 @@ Este proyecto busca atacar una problemática conocida en el sector de la salud p
 El cliente se encontrará con una interfaz amigable e intuitiva donde podrá hacer su inicio de sesión mediante un carnet o ingresando en la opción de número de documento. Al hacerlo, el sistema le informa la disponibilidad de los medicamentos en el lugar y en caso afirmativo, el cliente podrá confirmar la solicitud de entrega de medicamentos de bajo riesgo con los botones disponibles en la interfaz. Luego, el cliente podrá finalizar su sesión y recoger sus medicamentos en la zona de dispensación.
 
 ![](https://github.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/blob/main/Imagenes/SE%20Smash_Rows.png  "Boceto del prototipo funcional")
+
+## Logo
+
+![70px](https://github.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/blob/791833c79e3f0763105ecee6283dce88860c72be/Imagenes/MASH%202.png)
 
 ## Diagrama de bloques
 En el siguiente diagrama de bloques podrá observar un primer acercamiento al planteamiento de las conexiones entre los diferentes dispositivos que se utilizaran en el proyecto. 
