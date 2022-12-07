@@ -184,7 +184,7 @@ Además, hay un apartado especial de configuración el cuál da acceso solo a pe
 
 Para el diseño de la caja, se tomó como punto de partida la medición de los componentes que estarían dentro de ella. Así, se realizaron mediciones de nuestra placa, un Arduino UNO y una protoboard. Con eso en cuenta, decidimos que lo mejor sería hacer un contenedor de 20cm X 20cm X 4.5cm; proyectando el diseño de acuerdo al boceto acordado previamente.
 
-**Falta imagen del boceto**
+![](https://github.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/blob/6ebb6a411e19a2d7d6a71270f6c9e23aabee9313/Imagenes/caja_bosquejo.jpeg)
 
 Como ayuda para la generación de los archivos de corte láser, usamos la herramienta online MakerCase, la cual nos permitió exportar en formato svg, y con ella tendríamos un buen punto de partida.
 ![](https://github.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/blob/main/Imagenes/cajaautocad.png)
