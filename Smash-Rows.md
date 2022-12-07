@@ -8,7 +8,7 @@
 
 ## Brochure
 
-![100px]()
+![100px](https://github.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/blob/main/Imagenes/Smash%20Rows%20-%20Sistemas%20Embebidos.png)
 
 ## Descripción de la Problemática
 
@@ -167,15 +167,15 @@ Para el diseño de la aplicación se utilizó el entorno de desarrollo de Androi
 
 Al dar clic en el botón “Insertar Documento” nos llevará a otra interfaz donde debemos diligenciar el campo con el número de documento de la persona a la cuál se le recetó el medicamento y dar clic en el botón “Consultar” por lo cuál se buscará en la base de datos y como respuesta se obtiene el nombre, apellido y el medicamento recetado de la persona. Justo en este momento, se abre la opción de “reclamar” el medicamento sí este llega a estar disponible en el lugar donde se está haciendo la consulta o la opción de “Cancelar” la operación. Sí se da clic en “Reclamar” se manda una señal de confirmación que funciona para la activación de los motores y la posterior dispensación automática del medicamento correspondiente. 
 
-![Insertar Documento](https://github.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/blob/main/Imagenes/App_Image/Insertar_Documento.png)
+![30px](https://github.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/blob/main/Imagenes/App_Image/Insertar_Documento.png)
 
 Al dar clic en “Escanear Documento” nos llevará a otra interfaz que aún se encuentra en desarrollo ya que no se ha logrado hacer la conexión mediante la aplicación de la tecnología NFC del dispositivo utilizado. 
 
-![Escanear Documento](https://github.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/blob/main/Imagenes/App_Image/EscanearDocumento.png)
+![30px](https://github.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/blob/main/Imagenes/App_Image/EscanearDocumento.png)
 
 Al dar clic en “Acerca de” nos llevará a otra interfaz donde se muestra la información correspondiente al equipo que desarrolló el proyecto. 
 
-![Acerca de](https://github.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/blob/main/Imagenes/App_Image/AcercaDe.png)
+![30px](https://github.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/blob/main/Imagenes/App_Image/AcercaDe.png)
 
 Al dar clic en “Salir” la aplicación se cerrará. 
 
