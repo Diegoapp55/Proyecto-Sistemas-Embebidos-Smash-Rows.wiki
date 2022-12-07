@@ -176,16 +176,16 @@ Además, hay un apartado especial de configuración el cuál da acceso solo a pe
 ## Diseño de la caja
 
 Para el diseño de la caja, se tomó como punto de partida la medición de los componentes que estarían dentro de ella. Así, se realizaron mediciones de nuestra placa, un Arduino UNO y una protoboard. Con eso en cuenta, decidimos que lo mejor sería hacer un contenedor de 20cm X 20cm X 4.5cm. Para ello, usamos la herramienta online MakerCase, la cual nos permitió exportar en formato svg, y con ella tendríamos un buen punto de partida.
-![]()
+![](https://github.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/blob/01aa4586d8fcf6e09132b05178a7a831bb048921/Imagenes/cajaautocad.png)
 
 Posteriormente, se realizó en Illustrator la colocación de todos los agujeros que llevaría la caja, revisando siempre que las medidas fueran las adecuadas para las salidas de los componentes. Adicionalmente, se añadieron las imágenes que se querían colocar en la caja, luego de vectorizarlas.
-![](https://github.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/blob/01aa4586d8fcf6e09132b05178a7a831bb048921/Imagenes/)
+![](https://github.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/blob/01aa4586d8fcf6e09132b05178a7a831bb048921/Imagenes/Illustrator.png)
 
 Luego de terminado el diseño, se exportó como dwg y se abrió en AutoCAD, donde se pudo hacer la separación entre las capas que serían de corte y las de grabado. Así finalmente se pudo exportar el PDF que nos permitió realizar el corte de la caja.
-![](https://github.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/blob/01aa4586d8fcf6e09132b05178a7a831bb048921/Imagenes/)
+![](https://github.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/blob/01aa4586d8fcf6e09132b05178a7a831bb048921/Imagenes/PDFCaja)
 
 Finalmente, el resultado de la caja con los componentes montados es el siguiente:
-![](https://github.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/blob/01aa4586d8fcf6e09132b05178a7a831bb048921/Imagenes/)
+![](https://github.com/Diegoapp55/Proyecto-Sistemas-Embebidos-Smash-Rows/blob/01aa4586d8fcf6e09132b05178a7a831bb048921/Imagenes/cajaaaaja.png)
 
 ## Dificultades
 Durante el desarrollo del proyecto, presentamos varias dificultades. Entre esas está un fallo con la PCB. Al realizar las pruebas de conexión siempre se presentaba un corto, que resultó dañando la ESP32. Revisando se pudo comprobar que había un fallo en la sección de potencia, donde los reguladores no estaban cumpliendo correctamente su función.
